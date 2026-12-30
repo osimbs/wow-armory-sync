@@ -47,6 +47,10 @@ def profs(pr):
                 "max": t.get("max_skill_points", x.get("max_skill_points")),
                 "tier": (t.get("tier") or {}).get("name"),
                 "secondary": kind == "secondaries",
+                # every expansion's level, for the Professions dropdown
+                "tiers": [{"tier": (q.get("tier") or {}).get("name"), "skill": q.get("skill_points"),
+                           "max": q.get("max_skill_points")}
+                          for q in x.get("tiers") or [] if q.get("max_skill_points")],
             })
     return [p for p in out if p["name"] and p["max"]]
 
