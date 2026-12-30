@@ -1,5 +1,5 @@
 {
- "syncedAt": 1798587090030,
+ "syncedAt": 1798651378362,
  "characters": {
   "osimbs-retail": {
    "name": "Osimbs",
@@ -123,35 +123,204 @@
      "skill": 56,
      "max": 100,
      "tier": "Midnight Blacksmithing",
-     "secondary": false
+     "secondary": false,
+     "tiers": [
+      {
+       "tier": "Kul Tiran Blacksmithing",
+       "skill": 1,
+       "max": 175
+      },
+      {
+       "tier": "Cataclysm Blacksmithing",
+       "skill": 1,
+       "max": 75
+      },
+      {
+       "tier": "Classic Blacksmithing",
+       "skill": 300,
+       "max": 300
+      },
+      {
+       "tier": "Dragon Isles Blacksmithing",
+       "skill": 4,
+       "max": 100
+      },
+      {
+       "tier": "Khaz Algar Blacksmithing",
+       "skill": 100,
+       "max": 100
+      },
+      {
+       "tier": "Midnight Blacksmithing",
+       "skill": 56,
+       "max": 100
+      }
+     ]
     },
     {
      "name": "Mining",
      "skill": 57,
      "max": 100,
      "tier": "Midnight Mining",
-     "secondary": false
+     "secondary": false,
+     "tiers": [
+      {
+       "tier": "Draenor Mining",
+       "skill": 4,
+       "max": 100
+      },
+      {
+       "tier": "Pandaria Mining",
+       "skill": 2,
+       "max": 75
+      },
+      {
+       "tier": "Cataclysm Mining",
+       "skill": 1,
+       "max": 75
+      },
+      {
+       "tier": "Classic Mining",
+       "skill": 28,
+       "max": 300
+      },
+      {
+       "tier": "Dragon Isles Mining",
+       "skill": 10,
+       "max": 100
+      },
+      {
+       "tier": "Khaz Algar Mining",
+       "skill": 100,
+       "max": 100
+      },
+      {
+       "tier": "Midnight Mining",
+       "skill": 57,
+       "max": 100
+      }
+     ]
     },
     {
      "name": "Archaeology",
      "skill": 1,
      "max": 700,
      "tier": null,
-     "secondary": true
+     "secondary": true,
+     "tiers": []
     },
     {
      "name": "Cooking",
      "skill": 41,
      "max": 100,
      "tier": "Midnight Cooking",
-     "secondary": true
+     "secondary": true,
+     "tiers": [
+      {
+       "tier": "Kul Tiran Cooking",
+       "skill": 1,
+       "max": 175
+      },
+      {
+       "tier": "Draenor Cooking",
+       "skill": 1,
+       "max": 100
+      },
+      {
+       "tier": "Cataclysm Cooking",
+       "skill": 6,
+       "max": 75
+      },
+      {
+       "tier": "Classic Cooking",
+       "skill": 300,
+       "max": 300
+      },
+      {
+       "tier": "Dragon Isles Cooking",
+       "skill": 11,
+       "max": 100
+      },
+      {
+       "tier": "Khaz Algar Cooking",
+       "skill": 42,
+       "max": 100
+      },
+      {
+       "tier": "Midnight Cooking",
+       "skill": 41,
+       "max": 100
+      }
+     ]
     },
     {
      "name": "Fishing",
      "skill": 33,
      "max": 300,
      "tier": "Midnight Fishing",
-     "secondary": true
+     "secondary": true,
+     "tiers": [
+      {
+       "tier": "Kul Tiran Fishing",
+       "skill": 1,
+       "max": 175
+      },
+      {
+       "tier": "Legion Fishing",
+       "skill": 1,
+       "max": 100
+      },
+      {
+       "tier": "Draenor Fishing",
+       "skill": 11,
+       "max": 100
+      },
+      {
+       "tier": "Pandaria Fishing",
+       "skill": 1,
+       "max": 75
+      },
+      {
+       "tier": "Cataclysm Fishing",
+       "skill": 9,
+       "max": 75
+      },
+      {
+       "tier": "Northrend Fishing",
+       "skill": 1,
+       "max": 75
+      },
+      {
+       "tier": "Outland Fishing",
+       "skill": 8,
+       "max": 75
+      },
+      {
+       "tier": "Classic Fishing",
+       "skill": 62,
+       "max": 300
+      },
+      {
+       "tier": "Shadowlands Fishing",
+       "skill": 1,
+       "max": 200
+      },
+      {
+       "tier": "Dragon Isles Fishing",
+       "skill": 49,
+       "max": 100
+      },
+      {
+       "tier": "Khaz Algar Fishing",
+       "skill": 31,
+       "max": 300
+      },
+      {
+       "tier": "Midnight Fishing",
+       "skill": 33,
+       "max": 300
+      }
+     ]
     }
    ]
   },
@@ -232,28 +401,56 @@
      "skill": 73,
      "max": 150,
      "tier": "Mining",
-     "secondary": false
+     "secondary": false,
+     "tiers": [
+      {
+       "tier": "Mining",
+       "skill": 73,
+       "max": 150
+      }
+     ]
     },
     {
      "name": "Blacksmithing",
      "skill": 56,
      "max": 75,
      "tier": "Blacksmithing",
-     "secondary": false
+     "secondary": false,
+     "tiers": [
+      {
+       "tier": "Blacksmithing",
+       "skill": 56,
+       "max": 75
+      }
+     ]
     },
     {
      "name": "Cooking",
      "skill": 10,
      "max": 75,
      "tier": "Cooking",
-     "secondary": true
+     "secondary": true,
+     "tiers": [
+      {
+       "tier": "Cooking",
+       "skill": 10,
+       "max": 75
+      }
+     ]
     },
     {
      "name": "Fishing",
      "skill": 21,
      "max": 75,
      "tier": "Fishing",
-     "secondary": true
+     "secondary": true,
+     "tiers": [
+      {
+       "tier": "Fishing",
+       "skill": 21,
+       "max": 75
+      }
+     ]
     }
    ]
   }
