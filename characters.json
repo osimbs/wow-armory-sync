@@ -1,5 +1,5 @@
 {
- "syncedAt": 1798663573918,
+ "syncedAt": 1798746715616,
  "characters": {
   "osimbs-retail": {
    "name": "Osimbs",
@@ -10,9 +10,9 @@
    "spec": "Retribution",
    "realm": "Icecrown",
    "faction": "Alliance",
-   "ilvlAvg": 267,
-   "ilvlEquipped": 267,
-   "lastLogin": 1798655633000,
+   "ilvlAvg": 269,
+   "ilvlEquipped": 269,
+   "lastLogin": 1798737004000,
    "gear": [
     {
      "slot": "Head",
@@ -88,9 +88,9 @@
     },
     {
      "slot": "Trinket 1",
-     "name": "Breath of Jan'alai",
-     "quality": "Rare",
-     "ilvl": 263
+     "name": "Spirit-Rending Poison",
+     "quality": "Epic",
+     "ilvl": 292
     },
     {
      "slot": "Trinket 2",
